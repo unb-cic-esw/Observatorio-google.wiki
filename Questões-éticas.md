@@ -4,4 +4,4 @@ Todas as informações coletadas fazem parte da página de resultados do google,
 
 # Pesquisa
 
-O módulo de pesquisa utiliza uma ferramenta de testes de sites para utilizar o site em nome do usuário. Isso pode ser interpretado como um acesso automático ao google search, que é explicitamente abolido pelos seus termos de uso, descritos no arquivo robots.txt referentes ao google.
+O módulo de pesquisa utiliza uma ferramenta de testes de sites para utilizar o site em nome do usuário. Isso pode ser interpretado como um acesso automático ao google search, que é explicitamente abolido pelos seus termos de uso, descritos no arquivo robots.txt referentes ao google. Use este módulo responsavelmente.
