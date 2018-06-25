@@ -18,8 +18,11 @@ Utilizando o terminal navegue até a pasta clonada em que o repositório foi clo
         tar -xvzf geckodriver-v0.20.1-linux64.tar.gz
         rm geckodriver-v0.20.1-linux64.tar.gz
       ```
+O GeckoDriver será utilizado para que o Selenium possa ser executado com o Mozilla Firefox.
 
 ## Instalação
+
+Crie um ambiente virtual em python3 e instale as dependências do projeto executando os comandos abaixo:
 
 ```bash
 sudo apt-get install virtualenv
