@@ -1,10 +1,13 @@
-## Clonar o repositório
-Acesse [a página do github](https://github.com/unb-cic-esw/Observatorio-google) e clone o repositório para um repositório local.
 ## Pré-requisitos
 - python3
 - pip
 - Linux 64 bits
 - Mozilla Firefox
+
+## Clonar o repositório
+Acesse [a página do github](https://github.com/unb-cic-esw/Observatorio-google) e clone o repositório para um repositório local.
+
+Utilizando o terminal navegue até a pasta clonada em que o repositório foi clonado antes de realizar os passos a seguir.
 
 ## Ferramentas
 
@@ -19,6 +22,7 @@ Acesse [a página do github](https://github.com/unb-cic-esw/Observatorio-google)
 ## Instalação
 
 ```bash
+sudo apt-get install virtualenv
 virtualenv -p python3 venv
 source venv/bin/activate
 pip install -r requirements.txt
