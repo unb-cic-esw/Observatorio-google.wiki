@@ -40,9 +40,11 @@ node app.js
 ```
 
 - Execute os comandos a seguir para coletar os resultados das pesquisas no google dos termos contidos no arquivo _actors/actors.json_ com os perfis do arquivo _profiles.json_, um profile com _"login" : ""_ pode ser utilizado para realizar uma pesquisa sem login.
+- Substitua "<CAMINHO_GECKODRIVER>" pelo caminho absoluto até a pasta do geckodriver (incluindo no caminho a própria pasta).
+- Substitua "<URL>" pela url que receberá os dados. Para armazenar localmente, essa url será _http://localhost:5000/api/pesquisas_. Mas se o objetivo for armazenar no servidor do heroku, essa URL deve ser o caminho  
 ```bash
-export PATH=$PATH:diretório/onde/o/geckodriver/foi/extraido
-export POST_URL=url que receberá os dados(_http://localhost:5000/api/pesquisas_ para armazenar localmente)
+export PATH=$PATH:<CAMINHO_GECKODRIVER>
+export POST_URL=<URL>(_http://localhost:5000/api/pesquisas_ para armazenar localmente)
 python roda_pesquisas.py
 ```
 
