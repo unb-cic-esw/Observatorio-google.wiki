@@ -1,5 +1,10 @@
 ## Clonar o repositório
 Acesse [a página do github](https://github.com/unb-cic-esw/Observatorio-google) e clone o repositório para um repositório local.
+## Pré-requisitos
+- python3
+- pip
+- Linux 64 bits
+- Mozilla Firefox
 
 ## Ferramentas
 
