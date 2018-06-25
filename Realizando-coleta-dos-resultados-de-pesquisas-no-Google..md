@@ -19,9 +19,9 @@ Acesse [a página do github](https://github.com/unb-cic-esw/Observatorio-google)
 ## Instalação
 
 ```bash
-$ virtualenv -p python3 venv
-$ source venv/bin/activate
-$ pip install -r requirements.txt
+virtualenv -p python3 venv
+source venv/bin/activate
+pip install -r requirements.txt
 ```
 
 ## Execução
